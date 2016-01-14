@@ -1,3 +1,5 @@
+The highlights can be found [here](https://www.hdfgroup.org/HDF5/docNewFeatures/). This page deals with the ".NET fallout."
+
 # API Changes
 
 ## Types
