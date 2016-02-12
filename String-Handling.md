@@ -1,3 +1,3 @@
-Every string in HDF5 is represented as a byte sequence plus an explicit piece of metadata (encoding) or *a priori* knowledge. For link and attributes names their creation properties their character encoding. At this point, HDF5 supports two character encodings, ASCII (default) and UTF-8.
+Every string in HDF5 is represented as a byte sequence plus an explicit piece of metadata (encoding) or *a priori* knowledge. For link and attributes names, their creation properties their character encoding. At this point, HDF5 supports two character encodings, ASCII (default) and UTF-8.
 
 File names, field names in compound datatypes, string constants in enumerated types, and the tags of opaque types are limited to ASCII strings.
