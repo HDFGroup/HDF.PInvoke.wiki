@@ -47,3 +47,13 @@ namespace HDF.PInvoke
     }
 }
 ```
+With the right attribute creation property list
+```
+hid_t acpl = H5P.create(H5P.ATTRIBUTE_CREATE);
+H5P.set_char_encoding(lcpl, H5T.cset_t.UTF8)
+```
+this can be used to create attributes with UTF-8 encoded Unicode string names:
+```
+hid_t att = H5A.create_by_name(group, Encoding.UTF8.GetBytes("Ελληνικά"),
+                               Encoding.UTF8.GetBytes("日本語"), H5T.IEEE_F32LE, H5S.SCALAR, acpl);
+```
