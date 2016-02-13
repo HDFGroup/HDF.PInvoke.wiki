@@ -60,3 +60,20 @@ hid_t att = H5A.create_by_name(group,
                                Encoding.UTF8.GetBytes("日本語"),
                                H5T.IEEE_F32LE, H5S.SCALAR, acpl);
 ```
+
+Of course, this would be a little tedious for ASCII encoded strings, and that's why we provide a second PInvoke declaration as follows:
+```
+[DllImport(Constants.DLLFileName, EntryPoint = "H5Acreate_by_name",
+           CharSet = CharSet.Ansi,
+           CallingConvention = CallingConvention.Cdecl),
+ SuppressUnmanagedCodeSecurity, SecuritySafeCritical]
+ public extern static hid_t create_by_name
+     (hid_t loc_id, string obj_name, string attr_name, hid_t type_id,
+      hid_t space_id, hid_t acpl_id = H5P.DEFAULT,
+      hid_t aapl_id = H5P.DEFAULT, hid_t lapl_id = H5P.DEFAULT);
+```
+For ASCII strings, this simplifies the attribute creation to:
+
+```
+hid_t att = H5A.create_by_name(group, "dset", "attr1", H5T.IEEE_F32LE, H5S.SCALAR);
+```
