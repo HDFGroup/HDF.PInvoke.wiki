@@ -16,3 +16,5 @@ The character encoding of items 1, 2 is stored in their creation properties.
 The character encoding of 3 to 7 is limited to ASCII and NOT stored explicitly.
 
 The character encoding of 8 is stored in the attribute's or dataset's datatype.
+
+In the C-API, strings are represented as ``char*`` pointers.
