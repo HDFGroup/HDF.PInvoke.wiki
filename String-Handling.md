@@ -25,8 +25,8 @@ Let's consider an example:
 
 ```
 hid_t H5Acreate_by_name
-  (hid_t loc_id, const char *obj_name, const char *attr_name, hid_t type_id, hid_t space_id,
-   hid_t acpl_id, hid_t aapl_id, hid_t lapl_id)
+  (hid_t loc_id, const char *obj_name, const char *attr_name, hid_t type_id,
+   hid_t space_id, hid_t acpl_id, hid_t aapl_id, hid_t lapl_id)
 ```
 
 A suitable PInvoke declaration is:
@@ -41,8 +41,9 @@ namespace HDF.PInvoke
                    CallingConvention = CallingConvention.Cdecl),
          SuppressUnmanagedCodeSecurity, SecuritySafeCritical]
         public extern static hid_t create_by_name
-            (hid_t loc_id, byte[] obj_name, byte[] attr_name, hid_t type_id, hid_t space_id,
-             hid_t acpl_id = H5P.DEFAULT, hid_t aapl_id = H5P.DEFAULT, hid_t lapl_id = H5P.DEFAULT);
+            (hid_t loc_id, byte[] obj_name, byte[] attr_name, hid_t type_id,
+             hid_t space_id, hid_t acpl_id = H5P.DEFAULT,
+             hid_t aapl_id = H5P.DEFAULT, hid_t lapl_id = H5P.DEFAULT);
     ...
     }
 }
@@ -54,6 +55,8 @@ H5P.set_char_encoding(lcpl, H5T.cset_t.UTF8)
 ```
 this can be used to create attributes with UTF-8 encoded Unicode string names:
 ```
-hid_t att = H5A.create_by_name(group, Encoding.UTF8.GetBytes("Ελληνικά"),
-                               Encoding.UTF8.GetBytes("日本語"), H5T.IEEE_F32LE, H5S.SCALAR, acpl);
+hid_t att = H5A.create_by_name(group, 
+                               Encoding.UTF8.GetBytes("Ελληνικά"),
+                               Encoding.UTF8.GetBytes("日本語"),
+                               H5T.IEEE_F32LE, H5S.SCALAR, acpl);
 ```
