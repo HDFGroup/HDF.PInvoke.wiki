@@ -20,3 +20,30 @@ The character encoding of 8 is stored in the attribute's or dataset's datatype.
 In the C-API, strings are represented as ``char*`` pointers. Counterparts on the .NET side include ``byte[]`` and ``string`` (``StringBuilder``). .NET ``string`` strings are UTF-16 encoded Unicode strings. PInvoke supports declarative string marshaling for ASCII and Unicode (UTF-16) strings.
 
 In HDF.PInvoke, we have to strike a balance between the convenience of ``string`` strings, and HDF5's default ASCII encoding on one hand, and PInvoke's lack of support for marshaling UTF-8 encoded strings.
+
+Let's consider an example:
+
+```
+hid_t H5Acreate_by_name
+  (hid_t loc_id, const char *obj_name, const char *attr_name, hid_t type_id, hid_t space_id,
+   hid_t acpl_id, hid_t aapl_id, hid_t lapl_id)
+```
+
+A suitable PInvoke declaration is:
+
+```
+namespace HDF.PInvoke
+{
+    public unsafe sealed class H5A
+    {
+    ...
+        [DllImport(Constants.DLLFileName, EntryPoint = "H5Acreate_by_name",
+                   CallingConvention = CallingConvention.Cdecl),
+         SuppressUnmanagedCodeSecurity, SecuritySafeCritical]
+        public extern static hid_t create_by_name
+            (hid_t loc_id, byte[] obj_name, byte[] attr_name, hid_t type_id, hid_t space_id,
+             hid_t acpl_id = H5P.DEFAULT, hid_t aapl_id = H5P.DEFAULT, hid_t lapl_id = H5P.DEFAULT);
+    ...
+    }
+}
+```
