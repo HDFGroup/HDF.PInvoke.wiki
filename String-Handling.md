@@ -3,7 +3,12 @@ Strings appear in HDF5 in the following places:
 1. Link names (HDF5 path names)
 2. Attribute names
 3. Attribute or dataset elements
-4. File names (including external links and layout)
+4. File names
+   - Of HDF5 files in general
+   - In the definition external links
+   - In the description of a dataset's external layout
+   - The log file name in the LOG VFD
+   - The file name extension patterns in the SPLIT VFD
 5. Field names of compound datatypes
 6. String constants in enumerated datatypes
 7. Tags of opaque datatypes
