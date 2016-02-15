@@ -3,13 +3,14 @@ Strings appear in HDF5 in the following places:
 1. Link names (HDF5 path names)
 2. Attribute names
 3. Attribute or dataset elements
-4. File names
+4. File names (including external links and layout)
 5. Field names of compound datatypes
 6. String constants in enumerated datatypes
 7. Tags of opaque datatypes
 8. The names of user-defined properties
 9. Data transformation expressions
-10. Comments (*Deprecated!*)
+10. External link prefixes
+11. Comments (*Deprecated!*)
 
 Every string in HDF5 is represented as a byte sequence plus an explicit piece of metadata (encoding) or *a priori* knowledge. Currently, HDF5 supports two character encodings, *ASCII* (default) and *UTF-8*.
 
@@ -17,7 +18,7 @@ The character encoding of items 1, 2 is stored in their creation properties.
 
 The character encoding of 3 is stored in the attribute's or dataset's datatype.
 
-The character encoding of 4 to 10 is limited to ASCII and NOT stored explicitly.
+Currently, the character encoding of 4 to 11 is limited to ASCII and NOT stored explicitly.
 
 In the C-API, strings are represented as ``char*`` pointers. Counterparts on the .NET side include ``byte[]`` and ``string`` (``StringBuilder``). .NET ``string`` strings are UTF-16 encoded Unicode strings. PInvoke supports declarative string marshaling for ASCII and Unicode (UTF-16) strings.
 
