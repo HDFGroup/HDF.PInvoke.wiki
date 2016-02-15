@@ -79,4 +79,4 @@ For ASCII strings, this simplifies the attribute creation to:
 hid_t att = H5A.create_by_name(group, "dset", "attr1", H5T.IEEE_F32LE, H5S.SCALAR);
 ```
 
-As tempting as it might appear to use this shortcut, *we strongly discourage you from using this function.* Unless you are certain that you'll never leave the world of ASCII, don't do it! And even if you are certain, think of the person who might one day inherit your software. They deserve better.
+As tempting as it might appear to use this shortcut, *we strongly discourage you from using these function.* Unless you are certain that you'll never leave the world of ASCII, don't do it! And even if you are certain, think of the person who might one day inherit your software. They deserve better.
