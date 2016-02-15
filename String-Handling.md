@@ -17,7 +17,7 @@ The character encoding of items 1, 2 is stored in their creation properties.
 
 The character encoding of 3 is stored in the attribute's or dataset's datatype.
 
-The character encoding of 4 to 9 is limited to ASCII and NOT stored explicitly.
+The character encoding of 4 to 10 is limited to ASCII and NOT stored explicitly.
 
 In the C-API, strings are represented as ``char*`` pointers. Counterparts on the .NET side include ``byte[]`` and ``string`` (``StringBuilder``). .NET ``string`` strings are UTF-16 encoded Unicode strings. PInvoke supports declarative string marshaling for ASCII and Unicode (UTF-16) strings.
 
