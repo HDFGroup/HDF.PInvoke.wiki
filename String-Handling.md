@@ -8,7 +8,8 @@ Strings appear in HDF5 in the following places:
 6. String constants in enumerated datatypes
 7. Tags of opaque datatypes
 8. The names of user-defined properties
-9. Comments (*Deprecated!*)
+9. Data transformation expressions
+10. Comments (*Deprecated!*)
 
 Every string in HDF5 is represented as a byte sequence plus an explicit piece of metadata (encoding) or *a priori* knowledge. Currently, HDF5 supports two character encodings, *ASCII* (default) and *UTF-8*.
 
