@@ -1,4 +1,12 @@
-This page contains code snippets that show how a particular task may be accomplished in HDF.PInvoke.  All examples using `hid_t` assume the statement `using hid_t = System.Int32;` at the top of the source file.
+This page contains code snippets that show how a particular task may be accomplished in HDF.PInvoke.  All examples using `hid_t` assume a declaration like this
+```csharp
+#if HDF5_VER1_10
+using hid_t = System.Int64;
+#else
+using hid_t = System.Int32;
+#endif
+```
+at the top of the source file.
 
 # Attributes
 
