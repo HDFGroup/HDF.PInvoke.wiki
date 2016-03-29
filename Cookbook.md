@@ -14,7 +14,6 @@ This snippet reads the value from an attribute attached to the specified `object
 
       try
       {
-        // Open the Attribute
         attributeId = H5A.open(objectId, title);
         typeId = H5A.get_type(attributeId);
         var sizeData = H5T.get_size(typeId);
@@ -57,7 +56,6 @@ Here we create an attribute attached to the given `objectId`:
         H5T.set_size(stringId, new IntPtr(description.Length));
         attributeId = H5A.create(objectId, title, stringId, attributeSpace);
 
-        // Write
         IntPtr descriptionArray = Marshal.StringToHGlobalAnsi(description);
         H5A.write(attributeId, stringId, descriptionArray);
 
@@ -67,7 +65,6 @@ Here we create an attribute attached to the given `objectId`:
       }
       catch (Exception ex)
       {
-        System.Console.WriteLine(ex.ToString());
         return false;
       }
       finally
