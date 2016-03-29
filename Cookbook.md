@@ -6,6 +6,7 @@ This page contains code snippets that show how a particular task may be accompli
 
 This snippet reads the value from an attribute attached to the specified `objectId`.
 
+```csharp
     private bool ReadStringAttribute(hid_t objectId, string title, out string value)
     {
       value = "";
@@ -41,9 +42,11 @@ This snippet reads the value from an attribute attached to the specified `object
         if (typeId != null) H5T.close(typeId);
       }
     }
+```
 
 Here we create an attribute attached to the given `objectId`:
 
+```csharp
     private bool CreateStringAttribute(hid_t objectId, string title, string description)
     {
       hid_t attributeSpace = 0;
@@ -75,6 +78,7 @@ Here we create an attribute attached to the given `objectId`:
         if (attributeSpace != 0) H5S.close(attributeSpace);
       }
     }
+```
 
 # Strings
 
@@ -82,6 +86,7 @@ Here we create an attribute attached to the given `objectId`:
 
 This snipped reads an array of strings from the specified file.  The array is padded with spaces to ensure that each record is aligned properly.  The parameter `recordLength` specifies the width of each record.
 
+```csharp
     private bool ReadStringArray(hid_t fileId, string datasetPath, int recordLength, out string[] datasetOut)
     {
       datasetOut = null;
@@ -130,3 +135,4 @@ This snipped reads an array of strings from the specified file.  The array is pa
 
       return true;
     }
+```
