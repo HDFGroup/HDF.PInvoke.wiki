@@ -8,7 +8,7 @@ using hid_t = System.Int32;
 ```
 at the top of the source file.
 
-Recipes in the cookbook currently include [Cookbook : Attributes] and [String Input/Output](Cookbook_:_Strings).
+Recipes in the cookbook currently include [[Attributes|Cookbook : Attributes]] and [String Input/Output](Cookbook_:_Strings).
 
 # Attributes
 
