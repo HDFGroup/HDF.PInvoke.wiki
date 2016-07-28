@@ -24,4 +24,6 @@ using hid_t = System.Int32;
 #endif
 ```
 
-Unfortunately, declarations like this interfere with IntelliSense. Let us know, if you've come up with a more elegant solution!
+Unfortunately, declarations like this interfere with IntelliSense.
+
+**Let us know, if you've come up with a more elegant solution!**
