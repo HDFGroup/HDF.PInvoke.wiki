@@ -1,0 +1,9 @@
+## HDF5 Release Version
+
+The versioning of the HDF5 software is described in this [technical note](https://www.hdfgroup.org/HDF5/doc/TechNotes/Version.html).
+
+HDF5 releases versions are of the form `MAJOR.MINOR.RELEASE`, where `MAJOR` is always 1, and, for the purposes of this discussion, `MINOR` is an even number (8 or 10). The `RELEASE` number changes with the release cycle, currently, about every 6 months. Additionally, an HDF5 version string may include a text suffix such as `-patch1` in `MAJOR.MINOR.RELEASE-patch1`.
+
+## HDF.PInvoke Assembly Version
+
+## HDF.PInvoke Assembly File Version
