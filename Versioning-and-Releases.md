@@ -6,4 +6,7 @@ HDF5 releases versions are of the form `MAJOR.MINOR.RELEASE`, where `MAJOR` is a
 
 ## HDF.PInvoke Assembly Version
 
+The HDF.PInvoke assembly version tracks the `MAJOR.MINOR.RELEASE` part of the HDF5 release version, plus a trailing `.0`.
+This version number does **not** track possible text suffixes of the HDF5 release version.
+
 ## HDF.PInvoke Assembly File Version
