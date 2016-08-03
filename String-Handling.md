@@ -15,8 +15,6 @@ Strings appear in HDF5 (file or API) in the following places:
 8. The names of user-defined properties
 9. Data transformation expressions
 10. External link prefixes
-
-External reference (might be a little outdated but still useful): [https://www.hdfgroup.org/HDF5/doc1.8/Advanced/UsingUnicode/index.html](https://www.hdfgroup.org/HDF5/doc1.8/Advanced/UsingUnicode/index.html) 
 11. Error messages
 12. Comments (*Deprecated!*)
 
@@ -90,3 +88,5 @@ hid_t att = H5A.create_by_name(group, "dset", "attr1", H5T.IEEE_F32LE, H5S.SCALA
 ```
 
 As tempting as it might appear to use this shortcut, *we strongly discourage you from using these functions.* Unless you are certain that you'll never leave the world of ASCII, don't do it! And even if you are certain, think of the person who might one day inherit your software. They deserve better.
+
+External reference (might be a little outdated but still useful): [https://www.hdfgroup.org/HDF5/doc1.8/Advanced/UsingUnicode/index.html](https://www.hdfgroup.org/HDF5/doc1.8/Advanced/UsingUnicode/index.html) 
