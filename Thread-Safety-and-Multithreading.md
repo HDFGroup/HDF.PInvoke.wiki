@@ -2,7 +2,7 @@ Because of the *code-free* nature of HDF.PInvoke, it is as thread-safe as the un
 
 **The NuGet packages contain unmanaged DLLs, which were built with [thread-safety enabled](https://www.hdfgroup.org/hdf5-quest.html#tsafe).**
 
-:warning: Currently, the [binaries distributed by The HDF Group](https://www.hdfgroup.org/HDF5/) are **not** built with thread-safety enabled.
+:warning: Currently, the [binaries distributed on The HDF Group website](https://www.hdfgroup.org/HDF5/) are **not** built with thread-safety enabled.
 
 :warning: There are two functions in HDF.PInvoke, `H5DO.append` and `H5DO.write_chunk`, that are thread-safe but **not atomic**. This may lead to unexpected (erroneous) application behavior when invoked by two or more threads simultaneously.
 
