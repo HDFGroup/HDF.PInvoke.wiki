@@ -19,7 +19,7 @@ Strings appear in HDF5 (file or API) in the following places:
 11. Error messages
 12. Comments (*Deprecated!*)
 
-Every string in HDF5 is represented as a byte sequence plus an explicit piece of metadata (encoding) or *a priori* knowledge. Currently, HDF5 supports two character encodings, *ASCII* (default) and *UTF-8*, for certain items.
+Every string in HDF5 is represented as a byte sequence plus an explicit piece of metadata (encoding) or *a priori* knowledge. Currently, HDF5 supports two character encodings, *ASCII* (default) and *UTF-8*, for certain items:
 
 The character encoding of items 1, 2 is stored in their creation properties.
 
