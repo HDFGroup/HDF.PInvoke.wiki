@@ -9,6 +9,7 @@ Strings appear in HDF5 (file or API) in the following places:
    - In the description of a dataset's external layout
    - The log file name in the LOG VFD
    - The file name extension patterns in the SPLIT VFD
+   - The file names in Virtual Datasets (VDS)
 5. Field names of compound datatypes
 6. String constants in enumerated datatypes
 7. Tags of opaque datatypes
