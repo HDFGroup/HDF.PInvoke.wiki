@@ -1,1 +1,1 @@
-On Windows, we use [CMake](https://cmake.org/) to build the native dependencies. The build process is described in detail [here](https://www.hdfgroup.org/HDF5/release/cmakebuild.html).
+On Windows, we use [CMake](https://cmake.org/) to build the native dependencies. The build process is described in detail [here](https://www.hdfgroup.org/HDF5/release/cmakebuild.html). The GitHub repository contains the CMake configuration files that were used to build the native dependencies included in the NuGet packages. 
