@@ -1,1 +1,1 @@
-On Windows, we use [CMake](https://cmake.org/) to build the native dependencies.
+On Windows, we use [CMake](https://cmake.org/) to build the native dependencies. The build process is described in detail [here](https://www.hdfgroup.org/HDF5/release/cmakebuild.html).
