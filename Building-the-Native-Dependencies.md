@@ -1,0 +1,1 @@
+On Windows, we use [CMake](https://cmake.org/) to build the native dependencies.
