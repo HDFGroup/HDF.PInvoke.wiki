@@ -1,6 +1,6 @@
 ## Reading a dataset of any type and dimensions
 This snippet reads a dataset from the specified file.
-
+```vbnet
     Private Function Read_dataset(ByVal hdf5file As Long, ByVal dsname As String)
         Dim dataset() as Integer
         Dim dsID = H5D.open(hdf5file, dsname, H5P.DEFAULT)
@@ -29,3 +29,4 @@ This snippet reads a dataset from the specified file.
         Next
        
     End Function
+```
