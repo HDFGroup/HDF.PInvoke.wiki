@@ -9,7 +9,7 @@ The anonymous function passed to ``visit`` allows us to save information back in
       var rootId = H5G.open(fileId, "/");
 
       H5O.visit(fileId, H5.index_t.NAME, H5.iter_order_t.INC, new H5O.iterate_t(
-        delegate(int objectId, IntPtr namePtr, ref H5O.info_t info, IntPtr op_data)
+        delegate(hid_t objectId, IntPtr namePtr, ref H5O.info_t info, IntPtr op_data)
         {
           string objectName = Marshal.PtrToStringAnsi(namePtr);
           H5O.info_t gInfo = new H5O.info_t();
