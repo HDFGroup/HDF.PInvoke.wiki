@@ -47,4 +47,4 @@
 ```
 
 ### File names
-File names should be Unicode and the open and close methods must support this.
+- Unicode filename string support (i.e. filenames and paths with special characters in them, i.e. ````c:\æ\ø.h5```)
