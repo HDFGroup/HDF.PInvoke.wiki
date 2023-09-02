@@ -45,3 +45,6 @@
     }
   }
 ```
+
+### File names
+File names should be Unicode and the open and close methods must support this.
